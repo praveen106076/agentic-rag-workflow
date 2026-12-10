@@ -1,0 +1,18 @@
+
+[
+  {
+    "question": "What documents are required for self-employed mortgage applicants?",
+    "role": "mortgage_advisor",
+    "expected_document_ids": ["MORT-001"]
+  },
+  {
+    "question": "What are the requirements for a personal loan?",
+    "role": "loan_advisor",
+    "expected_document_ids": ["LOAN-001"]
+  },
+  {
+    "question": "What documents are needed for customer onboarding and identity verification?",
+    "role": "customer_service",
+    "expected_document_ids": ["ONB-001"]
+  }
+]

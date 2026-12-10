@@ -1,0 +1,59 @@
+
+RABOBANK - FICTIONAL MORTGAGE POLICY
+Document ID: MORT-001
+Version: 1.0
+
+1. PURPOSE
+
+This document describes the general mortgage eligibility
+requirements for applicants seeking residential mortgages.
+
+2. EMPLOYMENT REQUIREMENTS
+
+Applicants can apply for a mortgage if they have permanent
+employment, temporary employment or are self-employed.
+
+Self-employed applicants must provide sufficient financial
+documentation to demonstrate their income stability.
+
+3. SELF-EMPLOYED APPLICANTS
+
+Self-employed applicants may be required to provide their
+annual financial statements for the previous three years.
+
+The bank may request additional documentation when income
+is variable or financial information is incomplete.
+
+4. INCOME VERIFICATION
+
+Income information must be verified using approved financial
+documents. The mortgage advisor must validate the documents
+before the application proceeds.
+
+5. DOCUMENT REQUIREMENTS
+
+Required documents may include:
+- Identity verification documents.
+- Income statements.
+- Employment contracts.
+- Annual financial statements.
+- Existing loan information.
+
+6. RISK ASSESSMENT
+
+Every mortgage application must undergo a financial
+affordability assessment.
+
+The assessment should consider income, existing debts,
+financial commitments and applicable lending criteria.
+
+7. APPROVAL
+
+Final mortgage approval must follow the bank's established
+approval process. An AI assistant must never independently
+approve or reject a mortgage application.
+
+8. DOCUMENT GOVERNANCE
+
+This is a fictional internal training document.
+Changes must be reviewed by an authorized policy owner.

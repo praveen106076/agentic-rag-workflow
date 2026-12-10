@@ -1,0 +1,47 @@
+
+RABOBANK - FICTIONAL PERSONAL LOAN POLICY
+Document ID: LOAN-001
+Version: 1.0
+
+1. PURPOSE
+
+This policy describes general requirements for personal
+loan applications.
+
+2. ELIGIBILITY
+
+Applicants must meet the bank's applicable eligibility
+and affordability requirements.
+
+3. INCOME VERIFICATION
+
+Applicants must provide acceptable proof of income.
+
+The bank may request additional information when income
+is irregular or insufficient documentation is available.
+
+4. CREDIT ASSESSMENT
+
+The applicant's existing financial commitments must be
+considered during the credit assessment.
+
+The bank must assess the applicant's ability to repay
+the requested loan.
+
+5. LOAN APPROVAL
+
+All loan approvals must follow the established credit
+approval procedures.
+
+An AI assistant may provide policy information but must
+not independently approve a loan.
+
+6. RESPONSIBLE LENDING
+
+Financial affordability and responsible lending must
+be considered before a lending decision is made.
+
+7. DOCUMENT GOVERNANCE
+
+This is a fictional internal training document.
+Changes must be reviewed by an authorized policy owner.

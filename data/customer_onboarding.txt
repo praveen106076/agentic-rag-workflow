@@ -1,0 +1,43 @@
+
+RABOBANK - FICTIONAL CUSTOMER ONBOARDING POLICY
+Document ID: ONB-001
+Version: 1.0
+
+1. PURPOSE
+
+This document describes the customer onboarding process.
+
+2. CUSTOMER IDENTIFICATION
+
+Customer identity must be verified before an account
+or banking service is activated.
+
+3. DOCUMENT VERIFICATION
+
+The onboarding process may require valid identification
+documents and additional supporting information.
+
+4. CUSTOMER DUE DILIGENCE
+
+The bank must perform appropriate customer due diligence
+according to applicable regulatory requirements.
+
+5. RISK SCREENING
+
+Additional checks may be required when risk indicators
+are identified during onboarding.
+
+6. ESCALATION
+
+Potentially suspicious or incomplete applications must
+be referred to the appropriate authorized team.
+
+7. DATA PROTECTION
+
+Customer information must be processed securely.
+Access must be restricted to authorized employees.
+
+8. DOCUMENT GOVERNANCE
+
+This is a fictional internal training document.
+Changes must be reviewed by an authorized policy owner.
